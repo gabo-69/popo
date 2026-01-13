@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3e8ff; /* light violet */
+  }
+  
+  h2 {
+    text-align: center;
+    color: #5a189a; /* dark violet */
+  }
+  
+  form {
+    width: 500px;
+    max-width: 90%;
+    background: #ffffff;
+    padding: 15px;
+    margin: 20px auto;
+    border: 2px solid #9d4edd; /* violet border */
+  }
+  
+  .row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  
+  input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #9d4edd;
+    font-size: 14px;
+  }
+  
+  input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #5a189a;
+    background-color: #f8f0ff;
+  }
+  
+  textarea {
+    height: 50px;
+    margin-bottom: 10px;
+  }
+  
+  label {
+    font-size: 14px;
+    color: #5a189a;
+  }
+  
+  button {
+    padding: 8px;
+    width: 100%;
+    background: #7b2cbf; /* violet button */
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: #5a189a;
+  }
+  
